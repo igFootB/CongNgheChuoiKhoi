@@ -1,0 +1,46 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "MyWallet",
+  "sourceName": "contracts/MyWallet.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "inputs": [],
+      "name": "deposite",
+      "outputs": [],
+      "stateMutability": "payable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "value",
+          "type": "uint256"
+        }
+      ],
+      "name": "withdraw",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "withdraw",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x6080604052348015600e575f5ffd5b505f80546001600160a01b0319163317905561012c8061002d5f395ff3fe608060405260043610602f575f3560e01c80632e1a7d4d1460335780633ccfd60b14604f578063a50ec32614604d575b5f5ffd5b348015603d575f5ffd5b50604d604936600460e0565b6060565b005b3480156059575f5ffd5b50604d60a1565b5f546001600160a01b031633146074575f5ffd5b604051339082156108fc029083905f818181858888f19350505050158015609d573d5f5f3e3d5ffd5b5050565b5f546001600160a01b0316331460b5575f5ffd5b60405133904780156108fc02915f818181858888f1935050505015801560dd573d5f5f3e3d5ffd5b50565b5f6020828403121560ef575f5ffd5b503591905056fea26469706673582212205ac64da81f180e5f5d394e998c70baa333e61c3dcc29658660ff3fd7928abb9164736f6c634300081c0033",
+  "deployedBytecode": "0x608060405260043610602f575f3560e01c80632e1a7d4d1460335780633ccfd60b14604f578063a50ec32614604d575b5f5ffd5b348015603d575f5ffd5b50604d604936600460e0565b6060565b005b3480156059575f5ffd5b50604d60a1565b5f546001600160a01b031633146074575f5ffd5b604051339082156108fc029083905f818181858888f19350505050158015609d573d5f5f3e3d5ffd5b5050565b5f546001600160a01b0316331460b5575f5ffd5b60405133904780156108fc02915f818181858888f1935050505015801560dd573d5f5f3e3d5ffd5b50565b5f6020828403121560ef575f5ffd5b503591905056fea26469706673582212205ac64da81f180e5f5d394e998c70baa333e61c3dcc29658660ff3fd7928abb9164736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/MyWallet.sol",
+  "buildInfoId": "solc-0_8_28-8e5e9c3aa4b97f8c1fbaa7904ada401936fbe981"
+}
